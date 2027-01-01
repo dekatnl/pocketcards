@@ -1,0 +1,127 @@
+<!doctype html><html lang=nl><meta charset=utf-8><title>Pocket Pals · Sterrenval</title><meta name=viewport content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover"><meta name=apple-mobile-web-app-capable content=yes><meta name=theme-color content="#101729"><link rel=apple-touch-icon sizes=180x180 href="apple-touch-icon.png">
+<style>
+*{box-sizing:border-box;touch-action:manipulation;-webkit-tap-highlight-color:transparent;user-select:none}body{margin:0;background:#0c1323;color:#fff4db;font:500 15px -apple-system,system-ui,sans-serif}main{max-width:580px;margin:auto;background:radial-gradient(ellipse at 30% 10%,#213652,transparent 58%),#0e1628;min-height:100dvh;padding-bottom:calc(22px + env(safe-area-inset-bottom))}button,select,input{font:650 14px system-ui;color:inherit;background:#ffffff0b;border:1px solid #ffffff26;border-radius:14px;min-height:45px;padding:0 12px;cursor:pointer}select option{background:#152139}button:active{scale:.97}button:focus-visible{outline:2px solid gold}[hidden]{display:none!important}.line{display:flex;align-items:center;justify-content:space-between;gap:8px}small{font-size:10px;font-weight:750;letter-spacing:1.9px;text-transform:uppercase;color:#f6d79e}
+#hero{position:relative;height:min(60svh,117vw,590px);background:linear-gradient(180deg,#0d13256b,transparent 25%,transparent 42%,#0e1628 100%),url(ref0.webp) center 46%/cover}
+#hero header{padding:calc(18px + env(safe-area-inset-top)) 19px 0;text-shadow:0 1px 5px #000}#hero header button{border-radius:50%;background:#10192a96;width:45px;font-size:23px}
+#brand{position:absolute;bottom:2px;text-align:center;width:100%;text-shadow:0 2px 12px #080718}h1,h2,h3{font-family:Georgia,serif;margin:0}h1{font-size:clamp(44px,13vw,74px);font-weight:normal;letter-spacing:-.06em}h1 i{color:#ffdc91}#brand small{letter-spacing:4px}#panel{padding:17px 19px}#go{width:100%;height:58px;background:linear-gradient(115deg,#dfac62,#ffe6a5,#edbf79);color:#322216;font-size:17px;box-shadow:0 4px 0 #80562d,0 6px 23px #ffbf551f;padding:0 19px}#go b{font-size:24px}#panel .line{margin:0 0 16px}#panel .line>button{flex:1}#panel p{font-size:13px;color:#bfccdf;line-height:1.55}#trail{display:flex;gap:7px}#trail button{flex:1;aspect-ratio:1;padding:0;border-color:#ffc86980}
+#album{padding:calc(12px + env(safe-area-inset-top)) 12px 0}#album header{margin-bottom:14px}#album h2{font-size:24px}#album input{width:100%;font-size:16px;user-select:text;cursor:text}#filters{margin:9px 0 17px}#filters select{min-width:0;flex:1;padding:0 6px;font-size:13px}#grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));row-gap:11px;margin:12px -3px}#grid.big{grid-template-columns:repeat(3,minmax(0,1fr))}.mini{position:relative;min-width:0;min-height:0;margin:0 3.5%;padding:0;container-type:inline-size;border:0;background:none}
+.sprite{background-image:var(--sprite);background-size:500% 500%;background-position:var(--x) var(--y);aspect-ratio:1}
+.tile{border-radius:12cqw;background:linear-gradient(135deg,var(--light),var(--accent));padding:4cqw;color:var(--dark);box-shadow:0 2cqw #0006;position:relative}.tile .sprite{border-radius:8cqw}.tile strong{font:700 12cqw Georgia;display:block;margin:4cqw 0;letter-spacing:-.3cqw}.tile footer{display:flex;justify-content:space-around;font:bold 10cqw system-ui;background:var(--dark);color:white;border-radius:5cqw;padding:1cqw}.tile em{position:absolute;right:4cqw;top:3cqw;color:#ffdc9b;text-shadow:0 1px 3px #000;font-size:17cqw}
+dialog{background:radial-gradient(ellipse at center,var(--dark,#37475e),#0b1120 75%);color:inherit;border:0;padding:calc(8px + env(safe-area-inset-top)) 12px calc(9px + env(safe-area-inset-bottom));margin:auto;width:100%;max-width:580px;max-height:none;height:100dvh}dialog::backdrop{background:#080e1d}dialog[open]{display:flex;flex-direction:column;justify-content:space-evenly;align-items:center}dialog .line{width:min(100%,430px)}#stage{container-type:inline-size;width:min(87vw,41dvh,390px);perspective:900px}#stage,#stage *{touch-action:none}article{position:relative;border-radius:6cqw;padding:2.6cqw;background:linear-gradient(130deg,#855425,#fff5bc 21%,#aa712e 40%,#ffe8a9 77%,#976428);box-shadow:0 15px 40px #0008,inset 0 0 0 1px #fff3af;overflow:hidden;transition:transform .35s ease}
+section{padding:3cqw;border-radius:4cqw;background:linear-gradient(135deg,var(--light),var(--accent));color:var(--dark)}section h2{font-size:8cqw;letter-spacing:-.35cqw}section .line{width:100%}section .sprite{margin:2cqw 0 3cqw;border-radius:2cqw;box-shadow:0 0 0 .65cqw #fff1bd;position:relative;overflow:hidden}section .sprite:after{content:'';position:absolute;inset:0;background:var(--shine,linear-gradient(120deg,transparent 45%,#fff5,transparent 55%));background-size:240% 100%;background-position:var(--spot,90%) 50%;mix-blend-mode:screen}section b{font-size:4.7cqw}section span{font:bold 3.6cqw system-ui}section p{font-size:4.3cqw;font-weight:600;line-height:1.28;margin:1.5cqw 0;min-height:11.5cqw}section footer{display:flex;justify-content:space-between;color:white;background:var(--dark);padding:2.2cqw 3cqw;border-radius:2cqw;font:bold 4cqw system-ui}
+#heart,#fav{font-size:20px}button.on{color:#ffc86b;border-color:#ffc86b}#note{text-align:center;color:#c3cede;font-size:12px}#about{padding:26px;height:auto;border-radius:22px;max-width:min(400px,90vw);line-height:1.6}#about h2{align-self:start}#about button{width:100%}
+</style>
+<main><div id=home><div id=hero><header class=line><small>✦ Serie 01</small><button id=info aria-label=Informatie>i</button></header><div id=brand><small>✧ Sterrenval ✧</small><h1>Pocket <i>Pals</i></h1></div></div><div id=panel>
+<button id=go class=line>Open collectie <b>→</b></button><div class=line><button id=liked>♡ Favorieten</button><button id=random>Verras me ✧</button></div><div class=line><small>Tien elementen</small><small>50 kaarten</small></div><div id=trail></div><p>Ontdek de eerste 50 monsters. In deze proefcollectie zijn alle kaarten en glanseffecten vrij te bekijken.</p><small>V0.1 · Verzamelalbum</small></div></div>
+<div id=album hidden><header class=line><button id=back>‹ Start</button><h2>Sterrenval</h2><button id=fav aria-label=Favorieten>♡</button></header>
+<input type=search placeholder="Zoek naam, nummer of vaardigheid" id=query><div id=filters class=line><select id=element aria-label=Element><option value="-1">Alle elementen</option></select><select id=sorter aria-label=Volgorde><option>Op nummer</option><option>Naam A–Z</option><option>Op sterren</option><option>Aanval</option><option>Leven</option></select><button id=size>Groter</button></div>
+<div class=line><small id=count></small><small id=hearts></small></div><div id=grid></div><p id=empty hidden>Geen kaarten gevonden. Wis je zoekterm of pas je filters aan.</p></div></main>
+<dialog id=view><div class=line><button id=closeView>‹ Terug</button><small id=number></small><button id=heart aria-label=Favoriet></button></div><div id=stage></div><div class=line><button id=prev aria-label=Vorige>◀</button><select id=finish aria-label=Uitvoering></select><button id=next aria-label=Volgende>▶</button></div><div id=note>Kantel de kaart of veeg naar de volgende</div></dialog>
+<dialog id=about><h2>Veldgids</h2><p>Elke kleur hoort bij een element. De sterren geven de vroegste speelronde aan. De aanval, het leven en de vaardigheid zijn alvast een voorproefje van de gevechten.</p><p>Tik op een hartje om een kaart op dit apparaat te bewaren als favoriet. Kies onder de kaart een van de tien afwerkingen en beweeg je vinger over de illustratie om de glans te zien.</p><button id=ok>Begrepen</button></dialog>
+<script>
+const types=['Vuur','Water','Natuur','Bliksem','IJs','Duister','Licht','Aarde','Magie','Draak']
+const tones=['ff8652 ffe9c7 802c1a','51baf5 dbf7ff 104e84','81cb62 f1ffcb 225633','ffd23e fffacd 78400f','76dfee e5ffff 15596d','b099de efe1ff 402c63','f6c966 fffae1 7b531a','bc895c fde5c4 62321f','eb8ccc ffe8fa 802561','49cabe c7fff1 064e48']
+const sheets=['sterrenval-01.webp','sterrenval-02.webp']
+const creatures=`Vonkie|Gloeipoot|De eerste aanval doet 10 extra schade.
+Vlamvos|Staartvuur|Raakt ook de buren van zijn doelwit voor 5 schade.
+Smeltie|Lavabad|Herstelt 5 leven na een geslaagde aanval.
+Asveer|Wedergeboorte|Komt één keer per duel terug met 10 leven.
+Sintelhoorn|Vuurstorm|Doet bij plaatsing 10 schade aan de vijandelijke voorste rij.
+Plonsje|Golfslag|Duwt een vijand één leeg vak opzij.
+Bubbel|Zeepbel|Beschermt één buur tegen de volgende treffer.
+Druppel|Duikvlucht|Ontwijkt de eerste aanval van een vuurmonster.
+Rifje|Parelschild|Vangt per treffer 10 schade op.
+Kwispel|Getijde|Herstelt na je beurt 10 leven bij alle waterburen.
+Sprietje|Klavergeluk|Geeft beide buren bij plaatsing 5 leven terug.
+Stippel|Sporenwolk|Verlaagt de aanval van het doelwit één beurt met 10.
+Kiem|Bladsprong|Springt na een aanval naar een leeg buurvak.
+Mosje|Bosgeest|Geeft je basis 10 leven per eigen natuurmonster.
+Orchidee|Schutkleur|Neemt één beurt het element van het doelwit over.
+Flitsel|Vonksprong|Mag meteen een monster aanvallen.
+Knetter|Donderrol|Doet 15 extra schade als je hand leeg is.
+Zoemie|Zoemstoot|Krijgt 10 aanval naast een ander bliksemmonster.
+Sprint|Lichtflits|Mag nog één keer aanvallen na een uitschakeling.
+Raikoen|Stormlied|Geeft je voorste rij deze beurt 10 extra aanval.
+Snoef|Rijpschild|Vangt de eerste 15 schade op.
+Pingu|IJspegel|Bevriest een vijand één beurt bij plaatsing.
+Floe|Sneeuwdeken|Je buren ontvangen deze ronde 5 schade minder.
+Rijm|Sluippas|Doet 20 extra schade aan bevroren monsters.
+Poolster|Winterblik|Onthult alle vallen en bevriest er één voor een beurt.
+Nachtel|Schaduwduik|Vliegt langs een verdediger naar een ander monster.
+Dommel|Nachtblik|Onthult de eerste verborgen val van de tegenstander.
+Inktje|Schimmenspel|Wisselt twee monsters op je eigen voorste rij om.
+Onyx|Ravenroep|Trek een kaart na het verslaan van een lichtmonster.
+Maantje|Roedelroep|Krijgt 10 aanval per andere eigen duisterkaart.
+Sterre|Ochtendzon|Herstelt bij plaatsing 10 leven van je basis.
+Solino|Zonnestraal|Geeft beide directe buren 5 extra aanval.
+Dons|Zwanenzang|Geeft na uitschakeling één vriend 15 leven.
+Luma|Glinsterstof|Verwijdert bevriezing bij alle eigen monsters.
+Aureool|Dageraad|Herstelt 5 leven bij je hele rij na elke beurt.
+Keitje|Kristalrug|Begint in verdediging en vangt 5 schade per treffer op.
+Bolster|Oprollen|Krijgt in verdediging 10 extra leven.
+Schalie|Rolsteen|Raakt bij plaatsing een vijand voor 10 schade.
+Kwarts|Steenkring|Geeft directe buren een schild van 10 leven.
+Barnie|Tunnel|Mag één keer langs de verdediging graven.
+Flonker|Wensstof|Trek een kaart en leg er één onder op je stapel.
+Toef|Sterrenruil|Vervang een handkaart door je bovenste trekkaart.
+Fabel|Wenshoorn|Geneest een vriend voor 15 leven.
+Pluim|Vleugelslag|Brengt een eigen steunkaart terug naar je hand.
+Prisma|Spiegelstaart|Kopieert één beurt de aanval van een vijand.
+Zephyr|Wolkenadem|Krijgt 5 extra aanval per draak naast zich.
+Robijn|Komeet|Raakt bij plaatsing het sterkste vijandelijke monster voor 10.
+Jade|Bamboeschild|Vangt 10 schade op naast een natuurmonster.
+Zilver|Vorstadem|Laat een vijand de volgende aanval overslaan.
+Aurum|Drakenzon|Geeft alle andere eigen draken 10 extra aanval.`.split('\n').map((s,i)=>{
+ let [name,move,desc]=s.split('|'),e=Math.floor(i/5),cost=1+i%5,a=cost*10+[5,0,-5,10,-5,5,0,-5,0,10][e]
+ return {name,move,desc,e,cost,a,h:cost*20+20-a}})
+const ids=creatures.map((_,i)=>i),num=i=>String(i+1).padStart(4,'0')
+function color(el,i){let [a,b,c]=tones[creatures[i].e].split(' ');el.style.cssText='--accent:#'+a+';--light:#'+b+';--dark:#'+c+';--sprite:url('+sheets[Math.floor(i/25)]+');--x:'+i%5*25+'%;--y:'+Math.floor(i%25/5)*25+'%'}
+const coatings=['Normaal','Glans','Zilver','Holografisch','Omgekeerde holo','Goud','Kristal','Regenboog','Zwartgoud','Sterrenstof']
+const rays=['#fff2','#fffd','#a3ccff99,#fff,#bcd4ff99','#62ffff99,#ff92da99,#edff76aa','#be83ff99,#95fff688','#ffcb5b66,#ffef98de','#abcaff99,#fff,#6dffff88','#f76a9599,#ffeb6699,#84ff8c99,#65baff99,#d278ff99','#ffbb3377,#fff69b99','#dbbdff99,#fff,#ffcd5caa']
+let liked=[],only=false,active=0,list=ids,down=null
+try{liked=JSON.parse(localStorage.pp01||'[]')}catch{}
+types.forEach((s,i)=>element.add(new Option(s,i)))
+coatings.forEach((s,i)=>finish.add(new Option(s,i)))
+function showAlbum(f=false){
+ only=f;query.value='';element.value=-1;home.hidden=true;album.hidden=false;draw();scrollTo(0,0)}
+function draw(){
+ let text=query.value.toLowerCase().trim()
+ list=ids.filter(i=>{let m=creatures[i];return (!only||liked.includes(i))&&(element.value==-1||m.e==element.value)&&[m.name,m.move,m.desc,types[m.e],num(i)].join(' ').toLowerCase().includes(text)})
+ let key=['','','cost','a','h'][sorter.selectedIndex]
+ if(key)list.sort((i,j)=>creatures[j][key]-creatures[i][key]);else if(sorter.selectedIndex===1)list.sort((i,j)=>creatures[i].name.localeCompare(creatures[j].name))
+ count.textContent=list.length+' / 50 kaarten';hearts.textContent='♥ '+liked.length;empty.hidden=list.length>0;fav.classList.toggle('on',only);fav.textContent=only?'♥':'♡'
+ grid.replaceChildren()
+ for(let i of list){let m=creatures[i],b=document.createElement('button');b.className='mini';color(b,i)
+ b.innerHTML='<div class=tile><div class=sprite></div><strong>'+m.name+'</strong><footer><span>✦ '+m.a+'</span><span>♥ '+m.h+'</span></footer>'+(liked.includes(i)?'<em>♥</em>':'')+'</div>'
+ b.onclick=()=>inspect(i);grid.append(b)}}
+function inspect(i){
+ active=i;let m=creatures[i];color(view,i)
+ number.textContent='✦ '+num(i)+' / 0050';heart.textContent=liked.includes(i)?'♥':'♡';heart.classList.toggle('on',liked.includes(i))
+ stage.innerHTML='<article><section><header class=line><h2>'+m.name+'</h2><span>'+types[m.e]+'</span></header><div class=sprite></div><div class=line><b>'+m.move+'</b><span>'+'★'.repeat(m.cost)+'</span></div><p>'+m.desc+'</p><footer><div>✦ '+m.a+' aanval</div><div>♥ '+m.h+' leven</div></footer></section></article>'
+ apply();if(!view.open)view.showModal()}
+function apply(){
+ const j=finish.selectedIndex,c=stage.firstChild
+ c.style.setProperty('--shine','linear-gradient(116deg,transparent 29%,'+rays[j]+',transparent 71%)')
+ c.style.background=['','','linear-gradient(130deg,#889aaa,white,#6e82a2,white)','#93ebd8','linear-gradient(125deg,#ffc8ed,#8fe7ef,#e6ff99,#e9afff)','linear-gradient(120deg,#bf7c13,#fff896,#b46700,#fff7ae,#ffb733)','#bcf5ff','linear-gradient(110deg,#ff8383,#ffde83,#8affa1,#9da6ff,#e6aaff)','linear-gradient(145deg,#19111d,#c69337,#131120,#ffcc68,#090516)','#dcbcff'][j]
+ c.querySelector('.sprite').style.filter=['','contrast(1.09)','grayscale(.7)','saturate(1.23)','','sepia(.55) saturate(1.45)','brightness(1.08)','saturate(1.28)','contrast(1.24)','saturate(1.1)'][j]
+ c.querySelector('section').style.backgroundImage=j===4?'linear-gradient(125deg,var(--light),#abfff1,var(--accent),#eccdff)':j===9?'radial-gradient(white 1px,transparent 2px),linear-gradient(135deg,var(--light),var(--accent))':''
+ if(j===9)c.querySelector('section').style.backgroundSize='19px 19px,cover'
+ if(!matchMedia('(prefers-reduced-motion: reduce)').matches)c.animate([{transform:'rotateY(-12deg)'},{transform:'none'}],250)}
+function step(d){inspect(list[(list.indexOf(active)+d+list.length)%list.length])}
+stage.onpointerdown=e=>{down=e.clientX;stage.setPointerCapture(e.pointerId);stage.firstChild.style.transition='none'}
+stage.onpointermove=e=>{if(down===null)return;let r=stage.getBoundingClientRect(),x=Math.max(-.5,Math.min(.5,(e.clientX-r.left)/r.width-.5)),y=(e.clientY-r.top)/r.height-.5,c=stage.firstChild;c.style.transform='rotateY('+x*34+'deg) rotateX('+-y*25+'deg)';c.style.setProperty('--spot',50-x*100+'%')}
+stage.onpointerup=stage.onpointercancel=e=>{let c=stage.firstChild;c.style.transform='';c.style.transition='';c.style.removeProperty('--spot');if(down!==null&&e.type==='pointerup'&&Math.abs(e.clientX-down)>95)step(e.clientX<down?1:-1);down=null}
+finish.onchange=apply;prev.onclick=()=>step(-1);next.onclick=()=>step(1)
+heart.onclick=()=>{liked=liked.includes(active)?liked.filter(i=>i!==active):[...liked,active];try{localStorage.pp01=JSON.stringify(liked)}catch{note.textContent='Alleen deze sessie bewaard'}inspect(active)}
+closeView.onclick=()=>view.close();view.onclose=()=>{if(!album.hidden)draw();counter()}
+function counter(){likedBtn.textContent='♡ Favorieten · '+liked.length}
+const likedBtn=document.getElementById('liked')
+likedBtn.onclick=()=>showAlbum(true);counter()
+go.onclick=()=>showAlbum();back.onclick=()=>{album.hidden=true;home.hidden=false;scrollTo(0,0)}
+fav.onclick=()=>{only=!only;draw()};element.onchange=sorter.onchange=query.oninput=draw
+size.onclick=()=>size.textContent=grid.classList.toggle('big')?'Kleiner':'Groter'
+info.onclick=()=>about.showModal();ok.onclick=()=>about.close()
+function single(i){list=ids;inspect(i)}
+random.onclick=()=>single(Math.floor(Math.random()*50))
+for(let i of [5,10,25,40,45]){let b=document.createElement('button');b.className='sprite';color(b,i);b.setAttribute('aria-label',creatures[i].name);b.onclick=()=>single(i);trail.append(b)}
+</script></html>
